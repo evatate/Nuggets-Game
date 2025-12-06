@@ -50,9 +50,6 @@ The user passes the two command line arguments to querier
 
 In `main` the server parses the command line arguments and initializes the values of its internal game struct. It then calls `play_game` which sets up client server protocol. From there, the messages from the clients are handled in `handle_message` and passed to the appropriate helper functions based on the current state of the game. The functions also frequently call `update_everyone` to update all client on the current state of the game. When the gold has all been collected, the message loop is terminated and `main` calls game over which alerts all clients that the game has ended and tells them the final state of the game. Finally, main cleans up memory.
 
-### Limitations
-none have been identified 
-
 ### Files 
 `server.c` - the implementation
 `Makefile` - compilation procedure
